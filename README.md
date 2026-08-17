@@ -1,3 +1,5 @@
+
+
 ## Release Logs
 
 [20251202]
@@ -14,7 +16,7 @@ docker pull chenshawn6915/multimodal-ipython-sandbox:oss-v2
 
 Yet another code sandbox for agent RL training ... but in jupyter notebook style.
 - Like jupyter notebook, user can execute multiple code blocks in the same session. All functions and variables are automatically stored after code execution.
-- Like jupyter notebook, when calling `plt.show` in the code block, a base64 format image will be returned via `image` field.
+- Like jupyter notebook, when calling `plt.show` in the code block, a base64 format image will be returned via `images` field.
 - Like jupyter notebook, if the last line of code has no left value, the right value will be returned via `result` field.
 - While there is no docker or any other vitualization, to ensure safety, all code executions are guarded by HumanEval safe prefix.
 
